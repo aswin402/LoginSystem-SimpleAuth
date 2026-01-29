@@ -96,8 +96,8 @@ The frontend is configured to point to `http://localhost:4000` by default via `l
 ## Images
 
 ![login](screenshots/login.png)
-![register](screenshots/register.png)
-![adminpage](screenshots/aminpage.png)
+![register](screenshots/regester.png)
+![adminpage](screenshots/adminpage.png)
 
 
 ## 👤 Author
